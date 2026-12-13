@@ -10,7 +10,3 @@ Live demo: https://ahmedsakr-ai.github.io/sample-websites/studio/
 ![At 390 wide](screenshots/studio-390.png)
 
 The page at 1280 wide, and the same page at 390 wide.
-
-## Licence
-
-MIT, in [LICENSE](LICENSE).
